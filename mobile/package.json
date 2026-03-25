@@ -1,0 +1,12 @@
+{
+  "name": "fir-mobile",
+  "version": "1.0.0",
+  "description": "FIR History & Case Tracking System - Mobile Application",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["flutter", "mobile", "fir", "case-tracking"],
+  "author": "FIR Tracker Team",
+  "license": "MIT"
+}
